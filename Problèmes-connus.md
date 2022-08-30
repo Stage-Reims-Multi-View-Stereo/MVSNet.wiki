@@ -1,0 +1,1 @@
+- Eviter de vérifier l'existence des fichiers (`os.path.exists`) du dataset dans la fonction `gen_revery_path()`. Vérifier à l'avance que les fichiers existent. Sinon cela prend trop de temps à vérifier que chaque fichier existe.
