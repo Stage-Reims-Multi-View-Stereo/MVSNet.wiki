@@ -5,7 +5,7 @@ Tous ne sont pas forcément utiles.
 Installer ces modules n'est nécessaire que pour :
 
 - Adapter le dataset 
-- Les scripts wrappers de MVSNet (JSON)
+- Les scripts wrappers de MVSNet (JSON) => ne fonctionne pas actuellement
 - Les notebooks
 
 [Comment installer des packages avec pip ?](https://stackoverflow.com/a/15593865)
