@@ -1,4 +1,6 @@
-Les scripts Pythons 3 ont été testés avec ces packages installés. Tous ne sont pas forcément utiles.
+Les scripts Pythons 3 ont été testés avec ces packages installés.
+
+Tous ne sont pas forcément utiles.
 
 Installer ces modules n'est nécessaire que pour :
 
