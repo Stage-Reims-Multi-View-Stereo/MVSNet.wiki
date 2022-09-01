@@ -12,7 +12,7 @@ singularity pull imvs_mvsnet.sif docker://rafrantz/imvs:mvsnet
 git clone https://github.com/Stage-Reims-Multi-View-Stereo/MVSNet
 ```
 
-Normalement, vous devez maintenant avoir les fichiers suivants dans `ROOT` :
+Vous devez maintenant avoir les fichiers suivants dans `ROOT` :
 ```
 ROOT/
     imvs_mvsnet.sif
