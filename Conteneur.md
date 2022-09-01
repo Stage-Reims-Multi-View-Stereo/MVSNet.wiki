@@ -2,6 +2,8 @@ Voici comment télécharger et lancer le conteneur qui permettra d'utiliser MVSN
 
 # Téléchargement du conteneur
 
+ROMEO uniquement : `module load singularity/3`
+
 ```
 singularity pull imvs_mvsnet.sif docker://rafrantz/imvs:mvsnet
 ```
