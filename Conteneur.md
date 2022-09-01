@@ -45,6 +45,8 @@ singularity shell --nv --cleanenv             \
 
 Maintenant, on peut lancer les commandes habnituelles de MVSNet dans le shell, par exemple :
 
+Voir : [MVSNet](MVSNet)
+
 ```
 python2 train.py --train_revery --revery_data_root /data/revery/ --regularization '3DCNNs'                     \
      --max_w 512 --max_h 288 --max_d 128 --model_folder /data/model --log_folder /data/model/log --num_gpus 4  \
