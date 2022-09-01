@@ -1,6 +1,10 @@
 Les scripts Pythons 3 ont été testés avec ces packages installés. Tous ne sont pas forcément utiles.
 
-Installer ces modules n'est nécessaire que pour adapter le dataset et les scripts wrappers de MVSNet.
+Installer ces modules n'est nécessaire que pour :
+
+- Adapter le dataset 
+- Les scripts wrappers de MVSNet (JSON)
+- Les notebooks
 
 [Comment installer des packages avec pip ?](https://stackoverflow.com/a/15593865)
 
