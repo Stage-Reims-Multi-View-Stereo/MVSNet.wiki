@@ -42,7 +42,7 @@ singularity shell --nv --cleanenv             \
 
 # Lancer MVSNet
 
-Maintenant, on peut lancer les commandes habnituelles de MVSNet, par exemple :
+Maintenant, on peut lancer les commandes habnituelles de MVSNet dans le shell, par exemple :
 
 ```
 python2 train.py --train_revery --revery_data_root /data/revery/ --regularization '3DCNNs'                     \
