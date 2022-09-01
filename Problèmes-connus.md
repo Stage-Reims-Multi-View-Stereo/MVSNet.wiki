@@ -1,6 +1,4 @@
-- Eviter de vérifier l'existence des fichiers (`os.path.exists`) du dataset dans la fonction `gen_revery_path()`. Vérifier à l'avance que les fichiers existent. Sinon cela prend trop de temps à vérifier que chaque fichier existe.
-
-- Arrêt à ~13k steps
+- Lancer Singularity depuis `srun` fait que l'entraînement se bloque vers 13k étapes.
 
 Depuis Singularity, fonctionne : 
 ```
