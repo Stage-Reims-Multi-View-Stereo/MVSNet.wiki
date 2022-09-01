@@ -1,1 +1,1 @@
-- Installer les [packages prérequis](Packages-prérequis)
+- Installer les [packages Python nécessaires](Packages-prérequis)
