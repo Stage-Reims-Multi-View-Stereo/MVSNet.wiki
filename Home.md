@@ -1,1 +1,1 @@
-Welcome to the MVSNet wiki!
+- Installer les [packages prérequis](Packages-prérequis)
