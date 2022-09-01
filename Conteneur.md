@@ -22,7 +22,7 @@ ROOT/
         [...]
 ```
 
-# Exécution du conteneur
+# Lancer le shell du conteneur
 
 Le conteneur ne contient **pas** de code, il contient seulement les dépendences. Il faudra monter le dépôt de MVSNet dans le conteneur.
 
