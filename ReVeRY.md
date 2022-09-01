@@ -6,6 +6,8 @@ Pour plus d'aide, lancer les scripts avec l'option `--help`.
 
 On considère que le dataset ReVeRY original se trouve dans `REVERY_DATA_ROOT_ORIG`, et le dataset après préprocessing dans `REVERY_DATA_ROOT`.
 
+Si toutes les étapes suivante sont effectuées, Le dataset `REVERY_DATA_ROOT` pour être donnné en entrée à MVSNet avec l'option `--train_revery --revery_data_root REVERY_DATA_ROOY`.
+
 ## Conversion des noms de fichiers
 
 ```
