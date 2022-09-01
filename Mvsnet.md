@@ -1,0 +1,1 @@
+Lire la [page principale de la documentation MVSNet](https://github.com/Stage-Reims-Multi-View-Stereo/MVSNet).
