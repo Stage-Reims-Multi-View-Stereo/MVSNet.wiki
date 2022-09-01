@@ -1,6 +1,6 @@
 Les scripts Pythons 3 ont été testés avec ces packages installés. Tous ne sont pas forcément utiles.
 
-Lien utile : [comment installer des packages avec pip ?](https://stackoverflow.com/questions/7225900/how-can-i-install-packages-using-pip-according-to-the-requirements-txt-file-from). (stackoverflow).
+Lien utile : [comment installer des packages avec pip ?](https://stackoverflow.com/questions/7225900/how-can-i-install-packages-using-pip-according-to-the-requirements-txt-file-from) (stackoverflow).
 
 ```
 anyio==3.6.1
