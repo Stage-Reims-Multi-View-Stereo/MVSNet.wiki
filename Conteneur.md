@@ -1,8 +1,4 @@
-# Sur ROMEO
-
-```
-module load singularity/3
-```
+VOici comment télécharger et exécuter le conteneur qui permettra d'exécuter MVSNet.
 
 # Téléchargement
 
