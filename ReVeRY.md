@@ -4,7 +4,7 @@ Les scripts sont dans le dossier `MVSNet/python3/preprocessing`.
 
 Pour plus d'aide, lancer les scripts avec l'option `--help`.
 
-On considère que le dataset ReVeRY original se trouve dans `REVERY_DATA_ROOT_ORIG`, le le dataset après préprocessing dans `REVERY_DATA_ROOT`.
+On considère que le dataset ReVeRY original se trouve dans `REVERY_DATA_ROOT_ORIG`, et le dataset après préprocessing dans `REVERY_DATA_ROOT`.
 
 ## Conversion des noms de fichiers
 
