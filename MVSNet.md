@@ -16,6 +16,8 @@ Voir : [Adaptation du dataset ReVeRY](ReVeRY).
 
 # Visualisation
 
-Les résultats sont visibles après test dans le notebook `python3/test/Vizualization.ipynb`.
+Les résultats sont visibles après test dans le notebook `python3/test/Vizualization.ipynb`. Il faudra indiquer le chemin de la scène dans le notebook.
 
-La SSIM et la RMSE peuvent être calculés après test dans le notebook `python3/test/Stats.ipynb`.
+La SSIM et la RMSE peuvent être calculés après test dans le notebook `python3/test/Stats.ipynb`. Il faudra indiquer le chemin de la scène dans le notebook.
+
+Note : vérifier bien que les prérequis Python 3 sont installés.
