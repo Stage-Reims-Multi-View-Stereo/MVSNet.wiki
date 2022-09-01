@@ -28,7 +28,7 @@ Le conteneur ne contient **pas** de code, il contient seulement les dépendences
 
 Voir [Comment monter des répertoires dans Singularity ?](https://docs.sylabs.io/guides/3.0/user-guide/bind_paths_and_mounts.html)
 
-En supposant que le dataset est situé dans `/scratch_p/$USER/revery`, et le modèle à entraîner est dans `/scratch_p/$USER/model`, alors la commande suivant permet de lancer le conteneur avec ces deux dossiers montés respectivement dans `/data/revery` et `/data/model`. On montera aussi le dépôt MVSNet dans `/app` :
+En supposant que le dataset est situé dans `/scratch_p/$USER/revery`, et le modèle à entraîner sera dans `/scratch_p/$USER/model`, alors la commande suivant permet de lancer le conteneur avec ces deux dossiers montés respectivement dans `/data/revery` et `/data/model`. On montera aussi le dépôt MVSNet dans `/app` :
 
 ```
 singularity shell --nv --cleanenv             \
