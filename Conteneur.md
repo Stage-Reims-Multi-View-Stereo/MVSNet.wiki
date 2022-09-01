@@ -28,7 +28,7 @@ ROOT/
 
 Le conteneur ne contient **pas** de code, il contient seulement les dépendences. Il faudra monter le dépôt de MVSNet dans le conteneur.
 
-Voir [Comment monter des répertoires dans Singularity ?](https://docs.sylabs.io/guides/3.0/user-guide/bind_paths_and_mounts.html)
+Voir : [Comment monter des répertoires dans Singularity ?](https://docs.sylabs.io/guides/3.0/user-guide/bind_paths_and_mounts.html)
 
 En supposant que le dataset est situé dans `/scratch_p/$USER/revery`, et le modèle à entraîner sera dans `/scratch_p/$USER/model`, alors la commande suivante permet de monter le répertoire `/scratch_p/$USER` dans `/data`. On montera aussi le dépôt MVSNet dans `/app` :
 
