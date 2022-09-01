@@ -1,6 +1,6 @@
 # Adaptation du Dataset ReVeRY
 
-Les scripts sont dans le dossier `MVSNet/python3/preprocessing`.
+Les scripts sont dans le dossier `MVSNet/python3/preprocessing`. On ce placera d'abord dans ce dossier.
 
 Pour plus d'aide, lancer les scripts avec l'option `--help`.
 
