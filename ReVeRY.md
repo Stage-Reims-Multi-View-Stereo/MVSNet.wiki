@@ -4,6 +4,8 @@ Les scripts sont dans le dossier `MVSNet/python3/preprocessing`. On ce placera d
 
 Pour plus d'aide, lancer les scripts avec l'option `--help`.
 
+Prévoir environ 200GB de d'espace disque.
+
 On considère que le dataset ReVeRY original se trouve dans `REVERY_DATA_ROOT_ORIG`, et le dataset après préprocessing dans `REVERY_DATA_ROOT`.
 
 `REVERY_DATA_ROOT_ORIG` doit contenir `029daxceaesg75nogqgqkupdepth1.png`, etc.
