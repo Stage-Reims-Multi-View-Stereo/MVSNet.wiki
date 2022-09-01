@@ -50,5 +50,5 @@ Voir : [Lancer MVSNet](MVSNet)
 ```
 python2 train.py --train_revery --revery_data_root /data/revery/ --regularization '3DCNNs'                     \
      --max_w 512 --max_h 288 --max_d 128 --model_folder /data/model --log_folder /data/model/log --num_gpus 4  \
-     --ckpt_step 80000 --noonline_augmentation --norefinement
+     --noonline_augmentation --norefinement
 ```
