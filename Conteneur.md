@@ -24,6 +24,6 @@ ROOT/
 
 # Exécution du conteneur
 
-Le conteneur ne contient *pas* de code, il contient seulement les dépendences. Il faudra monter le dépôt de MVSNet dans le conteneur.
+Le conteneur ne contient **pas** de code, il contient seulement les dépendences. Il faudra monter le dépôt de MVSNet dans le conteneur.
 
 => [Comment monter des fichiers dans Singularity ?](https://docs.sylabs.io/guides/3.0/user-guide/bind_paths_and_mounts.html)
