@@ -13,3 +13,9 @@ Le dossier `REVERY_DATA_ROOT` doit être structuré de la façon suivante.
 Des scripts ont été fournis qui permettent de générer tous ces fichiers.
 
 Voir : [Adaptation du dataset ReVeRY](ReVeRY).
+
+# Visualisation
+
+Les résultats sont visibles après test dans le notebook `python3/test/Vizualization.ipynb`.
+
+La SSIM et la RMSE peuvent être calculés après test dans le notebook `python3/test/Stats.ipynb`.
