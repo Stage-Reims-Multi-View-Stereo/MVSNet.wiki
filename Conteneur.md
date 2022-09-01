@@ -1,4 +1,4 @@
-Voici comment télécharger et exécuter le conteneur qui permettra d'exécuter MVSNet. On suppose que l'on est dans un dossier qui s'appelle `ROOT`.
+Voici comment télécharger et lancer le conteneur qui permettra d'utiliser MVSNet. On suppose que l'on est dans un dossier qui s'appelle `ROOT`.
 
 # Téléchargement du conteneur
 
